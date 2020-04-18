@@ -6,7 +6,7 @@ As mentioned above in the prerequisite section, mongo-spark connector should be 
 ##Loading:
 I am using pyspark and boto3 with python to load the data into s3 in aws after processing.
 
-# 4.Datalake:
+##Datalake:
 Creating a datalake using aws glue with s3 before analyzing the data that addresses the challenges of dealing with large volumes of heterogeneous data. This data lake allows organizations to store all their data—structured and unstructured—in one centralized repository. Because data can be stored as it is and there is no need to convert it to a predefined schema.AWS Glue crawls the used data sources and constructs a data catalog using pre-built classifiers for any data formats.
 In this project, I am creating a data lake in us-east-1 region.
 
