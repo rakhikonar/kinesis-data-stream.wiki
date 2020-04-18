@@ -13,7 +13,7 @@ In this project, I am creating a data lake in us-east-1 region.
 Athena is serverless, hence there is no infrastructure to manage.Amazon Athena is an interactive query service that makes it easy to analyze data in Amazon S3 using standard SQL. Athena with AWS Glue Data Catalog, allowing to create a unified metadata repository for the processed data.
 I have used query to get the complete details of products in Athena.
 
-isualization:
+##Visualization:
 I have used Tableau for visualization as Athena provides a connection jar to connect with Tableau. It is a very good combination to visualize the data as it ensures the visualizations are taking advantage of the underlying Tableau Hyper engine, ensuring the maximize Tableau performance while minimizing AWS data lake and Athena costs. Tableau is very useful in dashboard creation as it provides feature to auto-update, data extract and job schedule as well as provides interacting dashboard feautures which helps to filter a specific data with just a click in that case we don't have to make any query changes in data lake or datawarehouse to see some particular result which is very efficient in production domain for continuous changes in data.Athena service optimizes and automates the configuration, processing, and loading of data to AWS Athena unlocking how users can return query results in Tableau.AWS Athena service simply push data from data lake and the service will automatically load it into your AWS Athena database for use in Tableau.
 There is two prerequisite to establish one connection between aws athena and Tableau.
 
